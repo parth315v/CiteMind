@@ -16,7 +16,7 @@ What makes it different from a simple "chat with your PDF" app:
 flowchart TD
     S([Question]) --> R[retrieve<br/>search the vector store]
     R --> G{grade_documents<br/>do the passages answer it?}
-    G -- relevant --> A[generate<br/>answer with [1] [2] citations]
+    G -- relevant --> A[generate<br/>answer with numbered citations]
     G -- not relevant, retries left --> W[rewrite_query<br/>better search wording]
     W --> R
     G -- not relevant, no retries --> N[no_answer<br/>say it was not found]
@@ -171,3 +171,5 @@ After running Step 6, record your score here. Only report the numbers you measur
 - The index lives in memory, so re-index after restarting the app.
 - The agent answers only from the documents. It does not browse the web or use other sources.
 - Use it for information lookup. Do not rely on it for legal, medical, or financial decisions.
+
+  ##Live Demo: https://citemindai.streamlit.app/
