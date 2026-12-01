@@ -1,0 +1,11 @@
+# requirements.txt: read by Streamlit Community Cloud and other hosts (same packages as pyproject.toml)
+streamlit
+langgraph
+langchain-core
+langchain-groq
+langchain-chroma
+langchain-huggingface
+chromadb
+sentence-transformers
+pypdf
+python-dotenv

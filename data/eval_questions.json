@@ -1,0 +1,181 @@
+[
+  {
+    "id": 1,
+    "question": "How many days of annual leave do employees receive?",
+    "answerable": true,
+    "expected_keywords": [
+      "22"
+    ],
+    "expected_section": "Annual leave"
+  },
+  {
+    "id": 2,
+    "question": "How many unused annual leave days can be carried over?",
+    "answerable": true,
+    "expected_keywords": [
+      "5"
+    ],
+    "expected_section": "Annual leave"
+  },
+  {
+    "id": 3,
+    "question": "What are the core working hours?",
+    "answerable": true,
+    "expected_keywords": [
+      "10:00",
+      "16:00"
+    ],
+    "expected_section": "Working hours"
+  },
+  {
+    "id": 4,
+    "question": "When can an employee start work flexibly?",
+    "answerable": true,
+    "expected_keywords": [
+      "07:00",
+      "10:00"
+    ],
+    "expected_section": "Working hours"
+  },
+  {
+    "id": 5,
+    "question": "How many remote days per week are allowed?",
+    "answerable": true,
+    "expected_keywords": [
+      "3"
+    ],
+    "expected_section": "Remote work"
+  },
+  {
+    "id": 6,
+    "question": "How long is the probation period before remote work is allowed?",
+    "answerable": true,
+    "expected_keywords": [
+      "90"
+    ],
+    "expected_section": "Remote work"
+  },
+  {
+    "id": 7,
+    "question": "What is the monitor allowance?",
+    "answerable": true,
+    "expected_keywords": [
+      "250"
+    ],
+    "expected_section": "Equipment"
+  },
+  {
+    "id": 8,
+    "question": "How many sick days does an employee get per year?",
+    "answerable": true,
+    "expected_keywords": [
+      "10"
+    ],
+    "expected_section": "Sick leave"
+  },
+  {
+    "id": 9,
+    "question": "When is a medical certificate required for sick leave?",
+    "answerable": true,
+    "expected_keywords": [
+      "3"
+    ],
+    "expected_section": "Sick leave"
+  },
+  {
+    "id": 10,
+    "question": "How many weeks of paid parental leave does the primary caregiver get?",
+    "answerable": true,
+    "expected_keywords": [
+      "16"
+    ],
+    "expected_section": "Parental leave"
+  },
+  {
+    "id": 11,
+    "question": "How many days are expense claims allowed after a purchase?",
+    "answerable": true,
+    "expected_keywords": [
+      "30"
+    ],
+    "expected_section": "Expense claims"
+  },
+  {
+    "id": 12,
+    "question": "Above what amount are receipts required?",
+    "answerable": true,
+    "expected_keywords": [
+      "25"
+    ],
+    "expected_section": "Expense claims"
+  },
+  {
+    "id": 13,
+    "question": "What is the annual learning budget?",
+    "answerable": true,
+    "expected_keywords": [
+      "1,200"
+    ],
+    "expected_section": "Learning budget"
+  },
+  {
+    "id": 14,
+    "question": "What is the minimum password length?",
+    "answerable": true,
+    "expected_keywords": [
+      "14"
+    ],
+    "expected_section": "Security"
+  },
+  {
+    "id": 15,
+    "question": "How soon must a lost device be reported?",
+    "answerable": true,
+    "expected_keywords": [
+      "24"
+    ],
+    "expected_section": "Security"
+  },
+  {
+    "id": 16,
+    "question": "When are performance reviews held?",
+    "answerable": true,
+    "expected_keywords": [
+      "June",
+      "December"
+    ],
+    "expected_section": "Performance reviews"
+  },
+  {
+    "id": 17,
+    "question": "How many guests can an employee bring in one day?",
+    "answerable": true,
+    "expected_keywords": [
+      "2"
+    ],
+    "expected_section": "Office access"
+  },
+  {
+    "id": 18,
+    "question": "What is the notice period after probation?",
+    "answerable": true,
+    "expected_keywords": [
+      "60"
+    ],
+    "expected_section": "Notice period"
+  },
+  {
+    "id": 19,
+    "question": "What is the current share price of Northwind Labs?",
+    "answerable": false,
+    "expected_keywords": [],
+    "expected_section": ""
+  },
+  {
+    "id": 20,
+    "question": "Does Northwind provide a company car?",
+    "answerable": false,
+    "expected_keywords": [],
+    "expected_section": ""
+  }
+]

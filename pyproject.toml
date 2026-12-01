@@ -1,0 +1,33 @@
+# pyproject.toml
+# ---------------
+# CiteMind: an agentic RAG assistant.
+# "uv sync" installs everything. "uv run pytest" runs the tests. "uv run streamlit run app.py" starts the app.
+
+[project]
+name = "citemind"
+version = "1.0.0"
+description = "Agentic RAG assistant that answers from your documents and cites its sources"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit",                    # the web page
+    "langgraph",                    # the agent (state machine with decisions and loops)
+    "langchain-core",               # shared building blocks (Document, prompts)
+    "langchain-groq",               # connects to Groq's chat models
+    "langchain-chroma",             # Chroma vector database for LangChain
+    "langchain-huggingface",        # local embedding models from Hugging Face
+    "langchain-text-splitters",     # chunking helpers
+    "chromadb",                     # the vector database itself
+    "sentence-transformers",        # runs the embedding model on your computer
+    "pypdf",                        # reads PDF pages
+    "python-dotenv",                # reads the .env file
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
